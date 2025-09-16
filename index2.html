@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Seed Market</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f3f8f2;
+    }
+    header {
+      background: #3b7a57;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      padding: 30px;
+      text-align: center;
+    }
+    .register {
+      margin: 30px 0;
+    }
+    .register button {
+      padding: 12px 25px;
+      margin: 10px;
+      border: none;
+      border-radius: 25px;
+      background: #3b7a57;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .register button:hover {
+      background: #2d5d43;
+    }
+    .seed-section {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+    .seed-card {
+      background: white;
+      padding: 20px;
+      border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; /* seed shape */
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+    .seed-card:hover {
+      transform: scale(1.05);
+    }
+    .seed-card h3 {
+      margin: 10px 0;
+      color: #3b7a57;
+    }
+    .seed-card p {
+      font-size: 14px;
+      text-align: justify;
+    }
+    .price-board {
+      margin: 30px 0;
+      padding: 20px;
+      background: #e8f5e9;
+      border-radius: 15px;
+      text-align: left;
+    }
+    footer {
+      background: #3b7a57;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌱 Seed Market</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Weather</a>
+      <a href="#">Register</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>Welcome to Seed Market</h2>
+    <p>Your trusted place to buy and sell quality seeds 🌾</p>
+
+    <!-- Register Section -->
+    <div class="register">
+      <h3>Register Now</h3>
+      <button onclick="alert('Seller Registration Page Coming Soon')">Register as Seller</button>
+      <button onclick="alert('Buyer Registration Page Coming Soon')">Register as Buyer</button>
+    </div>
+
+    <!-- Price Section -->
+    <div class="price-board">
+      <h3>🌾 Current Market Seed Prices (per kg)</h3>
+      <ul>
+        <li>Wheat: ₹25</li>
+        <li>Rice: ₹40</li>
+        <li>Maize: ₹22</li>
+        <li>Mustard: ₹55</li>
+        <li>Groundnut: ₹70</li>
+        <li>Fenugreek: ₹90</li>
+        <li>Barley: ₹28</li>
+        <li>Lentil: ₹80</li>
+        <li>Sesame: ₹110</li>
+        <li>Soyabean: ₹60</li>
+        <li>Chia: ₹200</li>
+        <li>Flax: ₹95</li>
+        <li>Sunflower: ₹85</li>
+        <li>Pumpkin: ₹75</li>
+        <li>Coriander: ₹120</li>
+        <li>Cumin: ₹150</li>
+      </ul>
+    </div>
+
+    <!-- Seeds Section -->
+    <h2>Featured Seeds</h2>
+    <div class="seed-section">
+      <div class="seed-card"><h3>🌾 Wheat</h3><p><b>Benefits:</b> Rich in fiber, supports digestion.</p><p><b>Planting Time:</b> Nov - Dec.</p></div>
+      <div class="seed-card"><h3>🍚 Rice</h3><p><b>Benefits:</b> Energy source, rich in carbs.</p><p><b>Planting Time:</b> May - June.</p></div>
+      <div class="seed-card"><h3>🌻 Mustard</h3><p><b>Benefits:</b> Oil-rich, boosts heart health.</p><p><b>Planting Time:</b> Oct - Nov.</p></div>
+      <div class="seed-card"><h3>🌽 Maize</h3><p><b>Benefits:</b> High in vitamins & antioxidants.</p><p><b>Planting Time:</b> June - July.</p></div>
+      <div class="seed-card"><h3>🥜 Groundnut</h3><p><b>Benefits:</b> Protein-rich, good for energy.</p><p><b>Planting Time:</b> June - July.</p></div>
+      <div class="seed-card"><h3>🌿 Fenugreek</h3><p><b>Benefits:</b> Controls blood sugar.</p><p><b>Planting Time:</b> Oct - Nov.</p></div>
+      <div class="seed-card"><h3>🌾 Barley</h3><p><b>Benefits:</b> Improves digestion, high in fiber.</p><p><b>Planting Time:</b> Nov - Dec.</p></div>
+      <div class="seed-card"><h3>🍲 Lentil</h3><p><b>Benefits:</b> Protein-rich, good for vegetarians.</p><p><b>Planting Time:</b> Nov - Dec.</p></div>
+      <div class="seed-card"><h3>🌱 Sesame</h3><p><b>Benefits:</b> Rich in healthy fats.</p><p><b>Planting Time:</b> June - July.</p></div>
+      <div class="seed-card"><h3>🌱 Soyabean</h3><p><b>Benefits:</b> High in protein, good for bones.</p><p><b>Planting Time:</b> June - July.</p></div>
+      <div class="seed-card"><h3>🌱 Chia</h3><p><b>Benefits:</b> Rich in omega-3, boosts energy.</p><p><b>Planting Time:</b> March - April.</p></div>
+      <div class="seed-card"><h3>🌱 Flax</h3><p><b>Benefits:</b> Improves digestion, omega-3 source.</p><p><b>Planting Time:</b> Oct - Nov.</p></div>
+      <div class="seed-card"><h3>🌻 Sunflower</h3><p><b>Benefits:</b> Produces healthy oil.</p><p><b>Planting Time:</b> Jan - Feb.</p></div>
+      <div class="seed-card"><h3>🎃 Pumpkin</h3><p><b>Benefits:</b> Rich in Vitamin A & antioxidants.</p><p><b>Planting Time:</b> June - July.</p></div>
+      <div class="seed-card"><h3>🌿 Coriander</h3><p><b>Benefits:</b> Aids digestion, aromatic spice.</p><p><b>Planting Time:</b> Oct - Nov.</p></div>
+      <div class="seed-card"><h3>🌿 Cumin</h3><p><b>Benefits:</b> Improves metabolism.</p><p><b>Planting Time:</b> Oct - Nov.</p></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Seed Market | Designed for Farmers 🌱</p>
+  </footer>
+</body>
+</html>
